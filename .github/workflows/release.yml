@@ -14,15 +14,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack bundled assets if present
+      - name: Fetch bundled assets (tiles + images)
         run: |
-          shopt -s nullglob
-          for z in assets-*.zip; do echo "unpacking $z"; unzip -o -q "$z"; rm "$z"; done
+          pip install --quiet pillow
+          python3 scripts/fetch_assets.py
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions"
             git config user.email "actions@github.com"
             git add -A
-            git commit -m "Unpack bundled Luna Atlas assets"
+            git commit -m "Fetch Luna Atlas tiles + high-res images"
             git push
           fi
       - uses: actions/setup-java@v4
