@@ -1,0 +1,42 @@
+{
+ "apollo11": {
+  "file": "lm.glb",
+  "label": "Apollo Lunar Module \u00b7 NASA 3D model"
+ },
+ "apollo12": {
+  "file": "lm.glb",
+  "label": "Apollo Lunar Module \u00b7 NASA 3D model"
+ },
+ "apollo14": {
+  "file": "lm.glb",
+  "label": "Apollo Lunar Module \u00b7 NASA 3D model"
+ },
+ "apollo15": {
+  "file": "astronaut.glb",
+  "label": "Apollo astronaut \u00b7 NASA 3D model"
+ },
+ "apollo16": {
+  "file": "astronaut.glb",
+  "label": "Apollo astronaut \u00b7 NASA 3D model"
+ },
+ "apollo17": {
+  "file": "astronaut.glb",
+  "label": "Apollo astronaut \u00b7 NASA 3D model"
+ },
+ "tycho": {
+  "file": "lro.glb",
+  "label": "Lunar Reconnaissance Orbiter \u00b7 NASA 3D model"
+ },
+ "copernicus": {
+  "file": "lro.glb",
+  "label": "Lunar Reconnaissance Orbiter \u00b7 NASA 3D model"
+ },
+ "imbrium": {
+  "file": "lro.glb",
+  "label": "Lunar Reconnaissance Orbiter \u00b7 NASA 3D model"
+ },
+ "shackleton": {
+  "file": "lro.glb",
+  "label": "Lunar Reconnaissance Orbiter \u00b7 NASA 3D model"
+ }
+}
