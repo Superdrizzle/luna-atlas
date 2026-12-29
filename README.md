@@ -1,5 +1,7 @@
 # 🌙 Luna Atlas
 
+![Luna Atlas](docs/branding/banner.jpg)
+
 **The Moon, mapped. Now hear it.**
 
 Offline Moon atlas for Android — real NASA LROC imagery bundled in the app, no connection needed to explore.
@@ -27,4 +29,4 @@ By [Atlas Orbital Scanning](https://www.instagram.com/atlas.orbital.scanning/) �
 
 [buymeacoffee.com/Superdrizzle](https://buymeacoffee.com/Superdrizzle)
 
-Imagery/audio/models: NASA (public domain) — LROC, Apollo, CGI Moon Kit. Map engine: Leaflet (BSD-2).
+Branding: [docs/branding](docs/branding/BRAND-GUIDELINES.md) · Imagery/audio/models: NASA (public domain) — LROC, Apollo, CGI Moon Kit. Map engine: Leaflet (BSD-2).
