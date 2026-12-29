@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch bundled assets (tiles + images)
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install --quiet pillow
           python3 scripts/fetch_assets.py
           if [ -n "$(git status --porcelain)" ]; then
